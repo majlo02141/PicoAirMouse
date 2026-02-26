@@ -2,8 +2,7 @@
 
 A high-performance, Plug & Play USB HID "Air Mouse" built from scratch using a Raspberry Pi Pico (RP2040) and an MPU6050 6-axis motion tracking sensor. 
 
-[INSERT_YOUR_GIF_HERE.gif]
-*(Add a short GIF here showing the device in your hand controlling the PC cursor)*
+https://youtu.be/RZKdKdd3kbc
 
 ## 🚀 Key Features
 
