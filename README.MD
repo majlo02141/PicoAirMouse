@@ -42,5 +42,5 @@ This project uses the official Raspberry Pi Pico C/C++ SDK and TinyUSB.
 1. Install the [Pico SDK](https://github.com/raspberrypi/pico-sdk) and CMake.
 2. Clone this repository:
    ```bash
-   git clone [https://github.com/YOUR_USERNAME/PicoAirMouse.git](https://github.com/YOUR_USERNAME/PicoAirMouse.git)
+   git clone [https://github.com/majlo02141/PicoAirMouse.git](https://github.com/majlo02141/PicoAirMouse.git)
    cd PicoAirMouse
